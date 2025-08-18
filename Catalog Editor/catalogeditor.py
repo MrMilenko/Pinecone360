@@ -5,6 +5,8 @@ Pinecone Catalog Editor (Tkinter)
 - Edits grouped catalog JSON: [{"TitleID": "...", "Title": "...", "DLC":[...], "TU":[...]}]
 - Also accepts a flat list and auto-groups.
 - No external dependencies. Python 3 + Tkinter only.
+TO-DO
+- Lots
 """
 import json
 import os
@@ -341,7 +343,7 @@ class CatalogEditor(ttk.Frame):
             return self.action_save()
         return True
 
-    # ---------- Actions ----------
+    # Actions
 
     def action_open(self):
         if not self.prompt_save_if_dirty():
@@ -433,7 +435,7 @@ class CatalogEditor(ttk.Frame):
             messagebox.showinfo("Validation", "Looks good!")
 
     def action_about(self):
-        messagebox.showinfo("About", "Pinecone Catalog Editor\nSingle-file Tkinter app.\n\nEdit grouped or flat catalog JSON for Xbox 360 / OG Xbox.")
+        messagebox.showinfo("About", "Pinecone Catalog Editor\nEdit grouped or flat catalog JSON for Xbox 360/OG Xbox 'Catalog' Databases.\n\nCopyright © 2025 Milenko")
 
     def action_exit(self):
         if not self.prompt_save_if_dirty():
@@ -535,7 +537,7 @@ class CatalogEditor(ttk.Frame):
         except Exception as e:
             messagebox.showerror("SHA1 Error", f"Failed to hash file:\n{e}")
 
-    # ---------- Populate UI ----------
+    # Populate UI
 
     def populate_titles(self):
         self.titles_list.delete(0, "end")

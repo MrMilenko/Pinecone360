@@ -1,0 +1,104 @@
+[
+  {
+    "TitleID": "45410062",
+    "Title": "Battlefield 2: Modern Combat",
+
+    "DLC": [
+      {
+        "ContentTypeCode": "00000002",
+        "ContentID": "4541006200000001",
+        "Name": "Warsome Booster Pack",
+        "Region": "Region Free",
+        "Archived": true,
+        "Version": "",
+        "SHA1": "",
+        "Notes": "Known DLC content folder under TDATA"
+      }
+    ],
+
+    "TU": [
+      {
+        "ContentTypeCode": "000B0000",
+        "ContentID": "0000000100000101",
+        "Name": "Title Update (NTSC 0101)",
+        "Region": "NTSC",
+        "Archived": true,
+        "Version": "0101",
+        "SHA1": "fa4095b260be4c64aa75eb28b079e6beb0cc6267",
+        "Notes": ""
+      },
+      {
+        "ContentTypeCode": "000B0000",
+        "ContentID": "0000000100000201",
+        "Name": "Title Update (NTSC 0201)",
+        "Region": "NTSC",
+        "Archived": true,
+        "Version": "0201",
+        "SHA1": "ca76b7f7a44a026cbf01a31e0e41570d7ec56c52",
+        "Notes": ""
+      },
+      {
+        "ContentTypeCode": "000B0000",
+        "ContentID": "0000000200000102",
+        "Name": "Title Update (PAL Dutch/English/Spanish/Swedish 0102)",
+        "Region": "PAL (DESw)",
+        "Archived": true,
+        "Version": "0102",
+        "SHA1": "4541006200000000000000000000000000000001",
+        "Notes": ""
+      },
+      {
+        "ContentTypeCode": "000B0000",
+        "ContentID": "0000000200000202",
+        "Name": "Title Update (PAL Dutch/English/Spanish/Swedish 0202)",
+        "Region": "PAL (DESw)",
+        "Archived": true,
+        "Version": "0202",
+        "SHA1": "d13c5482209853a5c133626b94f403fe319d3283",
+        "Notes": ""
+      },
+      {
+        "ContentTypeCode": "000B0000",
+        "ContentID": "0000000300000103",
+        "Name": "Title Update (PAL French/German/Italian 0103)",
+        "Region": "PAL (FGI)",
+        "Archived": true,
+        "Version": "0103",
+        "SHA1": "4541006200000000000000000000000000000002",
+        "Notes": ""
+      },
+      {
+        "ContentTypeCode": "000B0000",
+        "ContentID": "0000000300000203",
+        "Name": "Title Update (PAL French/German/Italian 0203)",
+        "Region": "PAL (FGI)",
+        "Archived": true,
+        "Version": "0203",
+        "SHA1": "4541006200000000000000000000000000000003",
+        "Notes": ""
+      },
+      {
+        "ContentTypeCode": "000B0000",
+        "ContentID": "0000000400000104",
+        "Name": "Title Update (Unknown 0104)",
+        "Region": "Unknown",
+        "Archived": true,
+        "Version": "0104",
+        "SHA1": "4541006200000000000000000000000000000004",
+        "Notes": "Region not yet confirmed"
+      },
+      {
+        "ContentTypeCode": "000B0000",
+        "ContentID": "0000000400000204",
+        "Name": "Title Update (Unknown 0204)",
+        "Region": "Unknown",
+        "Archived": true,
+        "Version": "0204",
+        "SHA1": "4541006200000000000000000000000000000005",
+        "Notes": "Region not yet confirmed"
+      }
+    ],
+
+    "Content": []
+  }
+]

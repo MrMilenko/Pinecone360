@@ -1,0 +1,122 @@
+[
+  {
+    "TitleID": "425307E0",
+    "Title": "Fallout: New Vegas",
+    "Content": [
+      {
+        "ContentTypeCode": "00007000",
+        "ContentID": "135E006D29AB0E2BF9941702C760A1C7B59C4C0D",
+        "Name": "Fallout: New Vegas (GOD)",
+        "Region": "Region Free",
+        "Archived": true,
+        "Version": "",
+        "SHA1": "",
+        "Notes": "Retail GOD package (PackageID EB3CB770CE0C30304118)"
+      }
+    ],
+    "DLC": [
+      {
+        "ContentTypeCode": "00000002",
+        "ContentID": "0000000000000000000000000000000000000001",
+        "Name": "Dead Money",
+        "Region": "Region Free",
+        "Archived": true,
+        "Version": "",
+        "SHA1": "d34db33fd34db33fd34db33fd34db33fd34db33f",
+        "Notes": "Example SHA1 present ⇒ treated as archived"
+      },
+      {
+        "ContentTypeCode": "00000002",
+        "ContentID": "0000000000000000000000000000000000000002",
+        "Name": "Honest Hearts",
+        "Region": "Region Free",
+        "Archived": false,
+        "Version": "",
+        "SHA1": "",
+        "Notes": "Placeholder ContentID"
+      },
+      {
+        "ContentTypeCode": "00000002",
+        "ContentID": "0000000000000000000000000000000000000003",
+        "Name": "Old World Blues",
+        "Region": "Region Free",
+        "Archived": false,
+        "Version": "",
+        "SHA1": "",
+        "Notes": ""
+      },
+      {
+        "ContentTypeCode": "00000002",
+        "ContentID": "0000000000000000000000000000000000000004",
+        "Name": "Lonesome Road",
+        "Region": "Region Free",
+        "Archived": false,
+        "Version": "",
+        "SHA1": "",
+        "Notes": ""
+      },
+      {
+        "ContentTypeCode": "00000002",
+        "ContentID": "0000000000000000000000000000000000000005",
+        "Name": "Courier's Stash",
+        "Region": "Region Free",
+        "Archived": false,
+        "Version": "",
+        "SHA1": "",
+        "Notes": ""
+      },
+      {
+        "ContentTypeCode": "00000002",
+        "ContentID": "0000000000000000000000000000000000000006",
+        "Name": "Gun Runners' Arsenal",
+        "Region": "Region Free",
+        "Archived": true,
+        "Version": "",
+        "SHA1": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+        "Notes": "Example SHA1 ⇒ archived"
+      }
+    ],
+    "TU": [
+      {
+        "ContentTypeCode": "000B0000",
+        "ContentID": "00000000000000000000000000000000000000F1",
+        "Name": "Title Update 1",
+        "Region": "Region Free",
+        "Archived": true,
+        "Version": "1",
+        "SHA1": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+        "Notes": ""
+      },
+      {
+        "ContentTypeCode": "000B0000",
+        "ContentID": "00000000000000000000000000000000000000F2",
+        "Name": "Title Update 2",
+        "Region": "Region Free",
+        "Archived": false,
+        "Version": "2",
+        "SHA1": "",
+        "Notes": ""
+      },
+      {
+        "ContentTypeCode": "000B0000",
+        "ContentID": "00000000000000000000000000000000000000F3",
+        "Name": "Title Update 3",
+        "Region": "Region Free",
+        "Archived": false,
+        "Version": "3",
+        "SHA1": "",
+        "Notes": ""
+      },
+      {
+        "ContentTypeCode": "000B0000",
+        "ContentID": "00000000000000000000000000000000000000F4",
+        "Name": "Title Update 4",
+        "Region": "Region Free",
+        "Archived": true,
+        "Version": "4",
+        "SHA1": "cccccccccccccccccccccccccccccccccccccccc",
+        "Notes": "Example SHA1 ⇒ archived"
+      }
+    ]
+  }
+]
