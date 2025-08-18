@@ -1,0 +1,115 @@
+[
+  {
+    "TitleID": "415608C3",
+    "Title": "Call of Duty: Black Ops II",
+    "DLC": [
+      {
+        "TitleID": "415608C3",
+        "ContentTypeCode": "00000002",
+        "ContentID": "96C87E4AB044B236F8A2272C65E8B7396172668A",
+        "Name": "Nuketown 2025",
+        "Region": "Region Free",
+        "Archived": true,
+        "Version": "",
+        "SHA1": "",
+        "Notes": ""
+      }
+    ]
+  },
+  {
+    "TitleID": "545107E6",
+    "Title": "Darksiders",
+    "TU": [
+      {
+        "TitleID": "545107E6",
+        "ContentTypeCode": "000B0000",
+        "ContentID": "961E66CFB4E4158817B987231535AF2321C575EF",
+        "Name": "Title Update 1",
+        "Region": "Region Free",
+        "Archived": true,
+        "Version": "1",
+        "SHA1": "",
+        "Notes": ""
+      }
+    ]
+  },
+  {
+    "TitleID": "54510896",
+    "Title": "Darksiders II",
+    "TU": [
+      {
+        "TitleID": "54510896",
+        "ContentTypeCode": "000B0000",
+        "ContentID": "FAE960DEAB642DE42E0B2661792C673148614E6E",
+        "Name": "Title Update",
+        "Region": "Region Free",
+        "Archived": true,
+        "Version": "",
+        "SHA1": "",
+        "Notes": ""
+      }
+    ]
+  },
+  {
+    "TitleID": "5454088D",
+    "Title": "The Darkness II",
+    "TU": [
+      {
+        "TitleID": "5454088D",
+        "ContentTypeCode": "000B0000",
+        "ContentID": "17C36323727EE0E06253E114E5526FB092009A4D",
+        "Name": "Title Update",
+        "Region": "Region Free",
+        "Archived": true,
+        "Version": "",
+        "SHA1": "",
+        "Notes": ""
+      }
+    ]
+  },
+  {
+    "TitleID": "425307E0",
+    "Title": "Fallout: New Vegas",
+    "Content": [
+      {
+        "TitleID": "425307E0",
+        "ContentTypeCode": "00007000",
+        "ContentID": "135E006D29AB0E2BF9941702C760A1C7B59C4C0D",
+        "Name": "Fallout: New Vegas (GOD)",
+        "Region": "Region Free",
+        "Archived": true,
+        "Version": "",
+        "SHA1": "",
+        "Notes": ""
+      }
+    ]
+  },
+  {
+    "TitleID": "5752082C",
+    "Title": "Middle-earth: Shadow of Mordor",
+    "Content": [
+      {
+        "TitleID": "5752082C",
+        "ContentTypeCode": "00007000",
+        "ContentID": "0D8EC798852E7DA1EA64EADF818D85E30E4CFE6D",
+        "Name": "Shadow of Mordor (GOD) — pkg A",
+        "Region": "Region Free",
+        "Archived": true,
+        "Version": "",
+        "SHA1": "",
+        "Notes": ""
+      },
+      {
+        "TitleID": "5752082C",
+        "ContentTypeCode": "00007000",
+        "ContentID": "AD6C4AFCB039F2963F3837C3D346096373835E3C",
+        "Name": "Shadow of Mordor (GOD) — pkg B",
+        "Region": "Region Free",
+        "Archived": true,
+        "Version": "",
+        "SHA1": "",
+        "Notes": ""
+      }
+    ]
+  }
+]
